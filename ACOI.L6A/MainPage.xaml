@@ -1,0 +1,11 @@
+﻿<ContentPage xmlns:local="clr-namespace:ACOI.L6A"
+             xmlns:components="clr-namespace:ACOI.L6A.Components"
+             x:Class="ACOI.L6A.MainPage">
+
+    <BlazorWebView x:Name="blazorWebView" HostPage="wwwroot/index.html">
+        <BlazorWebView.RootComponents>
+            <RootComponent Selector="#app" ComponentType="{x:Type components:Routes}" />
+        </BlazorWebView.RootComponents>
+    </BlazorWebView>
+
+</ContentPage>
